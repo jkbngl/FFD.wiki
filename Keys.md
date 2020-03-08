@@ -12,3 +12,5 @@ Default Debug Key
 ```
 keytool -exportcert -list -v -alias androiddebugkey  -keystore "C:\Users\Jakob Engl\ffdkey.jks"
 ```
+
+https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html
