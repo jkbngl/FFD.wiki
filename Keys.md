@@ -7,3 +7,8 @@ keytool -genkey -v -keystore "C:\Users\Jakob Engl\ffdkey.jks" -storetype JKS -ke
 ```
 keytool -exportcert -list -v -alias key -keystore "C:\Users\Jakob Engl\ffdkey.jks"
 ```
+
+Default Debug Key
+```
+keytool -exportcert -list -v -alias androiddebugkey  -keystore "C:\Users\Jakob Engl\ffdkey.jks"
+```
