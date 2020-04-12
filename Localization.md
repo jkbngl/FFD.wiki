@@ -1,0 +1,4 @@
+- Create the <newLanguage>.json file
+- Add it in the pubspec.yaml file to the assets
+- Add it to main.dart and backup_....dart file to the supportedLocales Array
+- Add it to the app_locationz.dart file to the isSupported function
