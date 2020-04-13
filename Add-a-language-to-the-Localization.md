@@ -1,4 +1,10 @@
 - Create the <newLanguage>.json file
+  - Copy full english json into deepl
+  - Let the json be translated in two parts as its to big
+  - Paste the result into AndroidStudio, and fix the wrong formatting in the json, like missing ',' or '"'
+  - Replace the wrong keys which were translated as well with the correct english ones
+  - Manually check the json file is everything was translated and not some parts were skipped
 - Add it in the pubspec.yaml file to the assets
 - Add it to main.dart and backup_....dart file to the supportedLocales Array
 - Add it to the app_locationz.dart file to the isSupported function
+- Test it in the app, and make sure all dialogs and stuff is still working and nothing was forgotten
