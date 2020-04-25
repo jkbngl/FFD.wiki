@@ -8,7 +8,7 @@ keytool -genkey -v -keystore "C:\Users\Jakob Engl\<nameOfTheKeyEnterHere>.jks" -
 keytool -exportcert -list -v -alias <aliasOfTheKeyEnterHere> -keystore "C:\Users\Jakob Engl\<nameOfTheKeyEnterHere>.jks"
 ```
 
-See Hash here:
+See Hash here: ![Hash ](https://imgur.com/a/rNnnCAD)
 
 
 Default Debug Key
