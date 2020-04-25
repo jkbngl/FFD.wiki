@@ -1,12 +1,15 @@
 # Generate
 ```
-keytool -genkey -v -keystore "C:\Users\Jakob Engl\ffdkey.jks" -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias key
+keytool -genkey -v -keystore "C:\Users\Jakob Engl\<nameOfTheKeyEnterHere>.jks" -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias <aliasOfTheKeyEnterHere>
 ```
 
 # Get Hash
 ```
-keytool -exportcert -list -v -alias key -keystore "C:\Users\Jakob Engl\ffdkey.jks"
+keytool -exportcert -list -v -alias <aliasOfTheKeyEnterHere> -keystore "C:\Users\Jakob Engl\<nameOfTheKeyEnterHere>.jks"
 ```
+
+See Hash here:
+
 
 Default Debug Key
 ```
