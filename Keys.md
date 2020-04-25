@@ -9,6 +9,7 @@ keytool -exportcert -list -v -alias <aliasOfTheKeyEnterHere> -keystore "C:\Users
 ```
 
 See Hash here: ![Hash ](https://imgur.com/a/rNnnCAD)
+https://imgur.com/a/rNnnCAD
 
 
 Default Debug Key
